@@ -1,0 +1,12 @@
+
+customer_id,frequency_risk,structuring_risk,geographical_risk,behavioural_risk,suspicious_pattern_risk,network_risk
+CUST001,20,10,15,20,10,15
+CUST002,85,90,75,80,95,90
+CUST003,45,30,50,40,35,45
+CUST004,90,85,80,75,95,100
+CUST005,10,15,20,10,15,10
+CUST006,60,70,55,65,75,80
+CUST007,35,25,30,40,20,35
+CUST008,95,95,90,85,100,95
+CUST009,25,40,20,30,35,25
+CUST010,70,65,75,60,80,85

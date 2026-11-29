@@ -1,0 +1,3 @@
+case_id,previous_status,new_status,investigation_outcome,analyst_notes,updated_at
+CASE_000001,Open,Under Review,Further Investigation Required,Reviewed transaction details; further examination required.,2026-11-03T11:06:32
+CASE_000001,Open,Under Review,Further Investigation Required,Reviewed transaction details; further examination required.,2026-11-27T11:33:18

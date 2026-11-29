@@ -1,0 +1,5 @@
+transaction_type,transaction_count,total_value,average_value
+Transfer,268,1416958.78,5287.159626865672
+Online Payment,255,1348261.86,5287.301411764706
+Cash Withdrawal,244,1146522.27,4698.861762295082
+Cash Deposit,233,1072121.21,4601.378583690987
