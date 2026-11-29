@@ -1,30 +1,27 @@
+# AML Intelligence – Financial Crime Analytics Platform
 
-# AML Intelligence
+An end-to-end Python-based Anti-Money Laundering (AML) analytics platform designed to demonstrate financial crime detection, transaction monitoring, customer risk assessment, and investigation workflows.
 
-### An Interactive Anti-Money Laundering Analytics Dashboard
+## Key Features
 
-AML Intelligence is a Python-based portfolio project that demonstrates analytical techniques used in anti-money laundering (AML) monitoring and financial crime risk analysis.
-
-The project combines transaction analysis, anomaly detection, customer risk scoring, and investigation case management in an interactive Streamlit dashboard.
-
-## Project Objectives
-
-- Analyse transaction activity and customer behaviour.
-- Identify unusual transaction patterns and potential anomalies.
-- Generate transaction monitoring alerts.
-- Assess customer risk using analytical indicators.
-- Support investigation tracking and audit-log review.
-- Present analytical outputs through an interactive dashboard.
+- **Transaction Monitoring:** Identify potentially suspicious transaction activity.
+- **Anomaly Detection:** Detect unusual transaction patterns and deviations.
+- **Customer Risk Scoring:** Assess customer-level risk using analytical indicators.
+- **Behavioural Analysis:** Examine customer transaction behaviour.
+- **Suspicious Activity Detection:** Identify patterns associated with potential financial crime.
+- **Transaction Network Analysis:** Explore relationships and connections between transactions and entities.
+- **Case Management:** Track investigation cases, statuses, and review notes.
+- **Audit Logging:** Maintain an investigation activity trail.
+- **Interactive Dashboard:** Explore analytical outputs through a Streamlit interface.
 
 ## Technology Stack
 
 - Python
 - Pandas and NumPy
-- Scikit-learn
-- Matplotlib and Seaborn
+- Scikit-learn (where implemented)
 - Plotly
 - Streamlit
-- NetworkX
+- Pytest
 
 ## Project Structure
 
@@ -33,72 +30,68 @@ AML_Intelligence/
 ├── app.py
 ├── requirements.txt
 ├── README.md
-├── .gitignore
+├── src/
+├── tests/
+├── visualisations/
 ├── data/
 │   ├── raw/
 │   └── processed/
-├── src/
-├── tests/
-└── visualisations/
+└── reports/
 ```
 
-## Run Locally
+*The structure above is illustrative; adjust it to match the actual repository.*
+
+## Installation and Setup
 
 1. Clone the repository:
 
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/AML_Intelligence.git
-   ```
+```bash
+git clone https://github.com/Nandini-Chatterjee13/AML_INTELLIGENCE_NC.git
+cd AML_INTELLIGENCE_NC
+```
 
-2. Move into the project directory:
+2. Create a virtual environment:
 
-   ```bash
-   cd AML_Intelligence
-   ```
+```bash
+python -m venv .venv
+```
 
-3. Create and activate a virtual environment:
+3. Activate it on Windows:
 
-   ```bash
-   python -m venv .venv
-   ```
-
-   Windows PowerShell:
-
-   ```powershell
-   .\.venv\Scripts\Activate.ps1
-   ```
+```bash
+.venv\Scripts\activate
+```
 
 4. Install dependencies:
 
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
+```bash
+pip install -r requirements.txt
+```
 
 5. Launch the dashboard:
 
-   ```bash
-   streamlit run app.py
-   ```
+```bash
+python -m streamlit run app.py
+```
 
-## Dashboard
+## Testing
 
-The Streamlit dashboard provides an overview of:
+Run the project test suite using:
 
-- Transaction volumes
-- AML monitoring alerts
-- High-risk customers
-- Open investigation cases
-- Customer risk distribution
-- Availability of the project's analytical datasets
+```bash
+python -m pytest -v
+```
 
-## Analytical Modules
+## Project Objective
 
-The source code includes modules for transaction preprocessing, exploratory analysis, anomaly detection, transaction monitoring, risk scoring, customer behavioural analysis, geographical risk analysis, transaction network analysis, and investigation case management.
+This project demonstrates how Python-based data analytics can support AML monitoring, suspicious activity identification, financial crime risk assessment, and structured investigation workflows.
 
-## Important Disclaimer
+## Disclaimer
 
-This is an educational portfolio project using synthetic transaction data and illustrative AML monitoring rules. Its alerts and risk indicators are not proof of money laundering or other financial crime. The project is not a production-ready banking compliance system and should not be used to make real customer decisions.
+This is an educational portfolio project. Its outputs are not a substitute for regulated AML systems, professional investigations, or financial institution compliance procedures.
 
 ## Author
 
-Developed as a Python and financial crime analytics portfolio project.
+**Nandini Chatterjee**
+
+GitHub: [Nandini-Chatterjee13](https://github.com/Nandini-Chatterjee13)
